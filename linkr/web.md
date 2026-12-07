@@ -186,6 +186,8 @@ Used to manage virtual disks and mount system images or maintenance images to th
 
 Supports uploading, mounting, unmounting, and deleting ISO, IMG images, and can view storage space and upload progress.
 
+Before use, enable **Virtual CD-ROM and disk** under **Advanced Settings → USB gadget**, then save and apply. See [Customize USB Devices](./advanced-usage/usb-gadget.md) for configuration and safe removal steps.
+
 After mounting the image, the controlled device will recognize it as a USB storage device, which can be used to install the system, load drivers, or perform offline maintenance.
 
 :::tip Note
@@ -199,6 +201,8 @@ After mounting the image, the controlled device will recognize it as a USB stora
 2. Virtual Sound Card
 
 Simulate a USB sound card on the controlled device and transmit the controlled device's audio to the browser for playback.
+
+Before use, enable **UAC1 virtual sound card** under **Advanced Settings → USB gadget**, then save and apply. See [Use the Virtual Sound Card](./advanced-usage/usb-gadget.md#use-the-virtual-sound-card).
 
 #### System Settings
 
@@ -260,7 +264,7 @@ Restart the Linkr device.
 
 #### Advanced Settings
 
-Used to configure the Linkr's remote access and device wakeup functions.
+Used to configure Linkr's remote access, device wakeup, and USB device functions.
 
 <div style={{textAlign: 'center'}}>
    <img src="/en/img/linkr/linkr-advance.webp" style={{width: '100%', maxWidth: '1200px'}} />
@@ -273,6 +277,10 @@ Connect the Linkr to the Tailscale network to achieve secure cross-LAN access. S
 2. MAC Device Wakeup
 
 Send a wakeup command to the controlled device via the network to achieve remote power-on. Suitable for devices that support Wake-on-LAN (WoL).
+
+3. USB gadget
+
+Customize the USB manufacturer name, product name, and VID/PID seen by the controlled device, and select keyboard, mouse, ACM clipboard serial, virtual sound card, and virtual storage functions. Saved settings must be applied to take effect. See [Customize USB Devices](./advanced-usage/usb-gadget.md).
 
 :::tip Note
 

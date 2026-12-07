@@ -44,7 +44,9 @@ The plugin provides `Linkrd.img`, which contains the installers for the remote c
 
 ### Open the installation disk
 
-1. In Linkr's web interface, go to **Keyboard & Mouse → Quick Paste → Clipboard sync** and turn on **Clipboard sync**. This enables USB ACM serial communication.
+If your firmware provides **Advanced Settings → USB gadget**, first enable **ACM clipboard serial port** and **Virtual CD-ROM and disk**, then save and apply before continuing below. See [Customize USB Devices](../advanced-usage/usb-gadget.md).
+
+1. In Linkr's web interface, go to **Keyboard & Mouse → Quick Paste → Clipboard sync** and check that the **Linkrd plugin** switch is on. To adjust USB functions, click **Manage USB in advanced settings**.
 2. Open **Virtual Devices → Virtual Disk**, find `Linkrd.img`, and mount it.
 3. On the remote computer, open the drive labeled **LINKRD** and select the folder for its operating system and processor.
 
